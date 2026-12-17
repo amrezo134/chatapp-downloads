@@ -1,11 +1,16 @@
-# Chatapp — تحميل التطبيق
+# Chatapp — تحميل التطبيقات
 
-أحدث نسخة من تطبيق **Chatapp** للأندرويد (ملف APK).
+أحدث نسخة من تطبيقات **Chatapp**. مفيش كود مصدري هنا، ملفات التطبيقات بس.
 
-### ⬇️ [تحميل أحدث نسخة](https://github.com/amrezo134/chatapp-downloads/releases/latest)
+### ⬇️ [صفحة التحميل](https://github.com/amrezo134/chatapp-downloads/releases/latest)
 
-- المستودع ده فيه ملف التطبيق بس. مفيش كود مصدري ولا أي ملفات تانية هنا.
-- النسخ القديمة بتتشال أول ما تنزل نسخة جديدة، فالموجود هنا دايمًا آخر نسخة.
+| الملف | إيه ده |
+| --- | --- |
+| [Chatapp.apk](https://github.com/amrezo134/chatapp-downloads/releases/download/latest/Chatapp.apk) | تطبيق الأندرويد — نزّله وثبّته على الموبايل |
+| [Chatapp-Desktop-Setup.exe](https://github.com/amrezo134/chatapp-downloads/releases/download/latest/Chatapp-Desktop-Setup.exe) | تطبيق ويندوز — ملف التثبيت |
+| [Chatapp-Desktop-Portable.zip](https://github.com/amrezo134/chatapp-downloads/releases/download/latest/Chatapp-Desktop-Portable.zip) | تطبيق ويندوز — نسخة من غير تثبيت |
+
+- الملفات بتتبدّل هنا أول ما تنزل نسخة جديدة، فاللي موجود دايمًا آخر نسخة. النسخ القديمة محفوظة في مكان تاني مش عام.
 - لو التطبيق متسطب عندك، هيقولك إن فيه نسخة جديدة من جوه التطبيق نفسه.
 
-**English:** The latest Chatapp Android build only. No source code lives here, and the previous APK is removed as soon as a new version ships.
+**English:** the latest Chatapp Android and Windows builds only. No source code here; each file is replaced when a new version ships.
